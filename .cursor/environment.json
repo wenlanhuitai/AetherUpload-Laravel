@@ -1,0 +1,13 @@
+{
+  "name": "AetherUpload-Laravel dev",
+  "user": "ubuntu",
+  "install": "bash .cursor/install.sh",
+  "start": "bash .cursor/start.sh",
+  "terminals": [
+    {
+      "name": "laravel-serve",
+      "command": "cd $HOME/host-app && php artisan serve --host=0.0.0.0 --port=8000"
+    }
+  ],
+  "ports": [8000]
+}
